@@ -15,13 +15,20 @@ A **graduate AI/ML job in Ireland**, starting in 2027. I finish my MSc in autumn
 - **Computer vision:** OpenCV
 - **Web apps:** Flask
 
-### 🚀 Featured project
+### 🚀 Featured projects
 
 [Thermal-Aided Sign Interpretation](https://github.com/Pranitthbh/thermal-sign-interpretation) reads four hand signs from thermal images.
 
 - **Result:** 36 of 41 test images right (88%)
 - **Data:** our own dataset, made with a thermal camera and 53 volunteers
 - **Team:** built with three teammates for my Bachelor of Engineering
+
+[GI Image Classifier](https://github.com/Pranitthbh/gi-disease-detection) sorts gastrointestinal (GI) endoscopy images into 8 classes.
+
+- **Result:** 1,071 of 1,196 test images right (89.5%)
+- **Data:** the public [Kvasir dataset](https://datasets.simula.no/kvasir/)
+- **Background:** the major project of my training internship at Inventeron
+- **Note:** student project for learning only, not for medical diagnosis
 
 ### 📄 Papers
 
