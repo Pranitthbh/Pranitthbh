@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm [Pranith](https://www.linkedin.com/in/pranith-bh/), an MSc Artificial Intelligence and Machine Learning student at the University of Limerick, Ireland.
+I'm [Pranith Bychanahalli Hiriyannagowda](https://www.linkedin.com/in/pranith-bh/), an MSc Artificial Intelligence and Machine Learning student at the University of Limerick, Ireland.
 
 I build computer vision projects: a model that reads images, and a simple web app around it so anyone can try it.
 
