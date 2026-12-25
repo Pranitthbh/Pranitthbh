@@ -2,20 +2,42 @@
 
 I'm [Pranith Bychanahalli Hiriyannagowda](https://www.linkedin.com/in/pranith-bh/), an MSc Artificial Intelligence and Machine Learning student at the University of Limerick, Ireland.
 
-I build computer vision projects: a model that reads images, and a simple web app around it so anyone can try it.
+I build AI projects that end in an app people can try. So far they cover computer vision, fraud detection, language model assistants and game AI.
 
 ### 🎯 Looking for
 
 A **graduate AI/ML job in Ireland**, starting in 2027. I finish my MSc in autumn 2027.
 
-### 🛠️ Tools
+### 🛠️ Skills
+
+**Main skills:**
 
 - **Languages:** Python, some R
 - **Machine learning:** TensorFlow, Keras
 - **Computer vision:** OpenCV
 - **Web apps:** Flask
 
+**Also used in my projects:**
+
+- **Machine learning:** PyTorch, scikit-learn, MLflow
+- **Language models:** retrieval-augmented generation (RAG), tool-calling agents, Groq, Ollama
+- **Data:** SQL, PostgreSQL, pandas, NumPy
+- **Apps and deployment:** FastAPI, Streamlit, Docker, Render, GitHub Actions
+- **Games:** Unity, C#
+
 ### 🚀 Featured projects
+
+[Payment Fraud Investigator](https://github.com/Pranitthbh/payment-fraud-investigator) gives card payments a risk score, then an AI agent looks into risky ones and drafts a report for a person to approve.
+
+- **Result:** PR-AUC of 0.964 for the PyTorch model and 0.971 for gradient boosting, on 525,661 test payments
+- **Data:** 1.85 million simulated card payments in PostgreSQL
+- **Limit:** in a small test, the agent was not proven better than the risk score alone
+
+[EU AI Act Assistant](https://github.com/Pranitthbh/eu-ai-act-assistant) answers questions about the EU AI Act and shows the articles behind each answer.
+
+- **Try it:** [live app](https://eu-ai-act-assistant.onrender.com) (the first visit can take about a minute)
+- **How:** it searches the law by meaning, then a language model answers from the parts it found
+- **Note:** student project, not legal advice
 
 [Thermal-Aided Sign Interpretation](https://github.com/Pranitthbh/thermal-sign-interpretation) reads four hand signs from thermal images.
 
@@ -29,6 +51,11 @@ A **graduate AI/ML job in Ireland**, starting in 2027. I finish my MSc in autumn
 - **Data:** the public [Kvasir dataset](https://datasets.simula.no/kvasir/)
 - **Background:** the major project of my training internship at Inventeron
 - **Note:** student project for learning only, not for medical diagnosis
+
+[Dinner Rush](https://github.com/Pranitthbh/dinner-rush) is a 3D restaurant game in Unity where every character runs on its own game AI.
+
+- **AI used:** A* pathfinding, behaviour trees, state machines, utility AI and flocking
+- **Team:** built by a team of three for the AI for Games module at the University of Limerick
 
 ### 📄 Papers
 
