@@ -10,20 +10,13 @@ A **graduate AI/ML job in Ireland**, starting in 2027. I finish my MSc in autumn
 
 ### 🛠️ Skills
 
-**Main skills:**
-
-- **Languages:** Python, some R
-- **Machine learning:** TensorFlow, Keras
+- **Languages:** Python, SQL, C#, some R
+- **Machine learning:** TensorFlow, Keras, PyTorch, scikit-learn, MLflow
 - **Computer vision:** OpenCV
-- **Web apps:** Flask
-
-**Also used in my projects:**
-
-- **Machine learning:** PyTorch, scikit-learn, MLflow
 - **Language models:** retrieval-augmented generation (RAG), tool-calling agents, Groq, Ollama
-- **Data:** SQL, PostgreSQL, pandas, NumPy
-- **Apps and deployment:** FastAPI, Streamlit, Docker, Render, GitHub Actions
-- **Games:** Unity, C#
+- **Data:** PostgreSQL, pandas, NumPy
+- **Apps and deployment:** Flask, FastAPI, Streamlit, Docker, Render, GitHub Actions
+- **Games:** Unity
 
 ### 🚀 Featured projects
 
